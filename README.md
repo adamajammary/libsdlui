@@ -40,7 +40,7 @@ Windows | shobjidl_core.h | [Win32 API](https://learn.microsoft.com/en-us/window
 
 ## Compilers and C++20
 
-libsdlgui uses modern [C++20](https://en.cppreference.com/w/cpp/compiler_support#cpp20) features and requires the following minimum compiler versions.
+libsdlui uses modern [C++20](https://en.cppreference.com/w/cpp/compiler_support#cpp20) features and requires the following minimum compiler versions.
 
 Compiler | Version
 -------- | -------
