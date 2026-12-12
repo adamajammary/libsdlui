@@ -18,8 +18,7 @@
 
 #if defined _android
 	#include <android/asset_manager_jni.h> // AAsset*, JNI*, j*
-	#include <sys/stat.h> // mkdir()
-	#include <uuid.h>     // uuid_generate
+	#include <uuid.h> // uuid_generate
 #elif defined _ios
 	#include <Foundation/Foundation.h> // NSUUID
     #include <Photos/Photos.h>         // PHPhotoLibrary
@@ -35,6 +34,10 @@
 	#include <UniformTypeIdentifiers/UniformTypeIdentifiers.h> // UTType
 #elif defined _windows
 	#include <shobjidl_core.h> // IFileOpenDialog, IFileSaveDialog
+#endif
+
+#if !defined _windows
+	#include <sys/stat.h> // mkdir()
 #endif
 
 #ifndef LIB_SDL_IMAGE_H

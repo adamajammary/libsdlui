@@ -465,9 +465,9 @@ void LSG_Exif::seekToHeader(FILE* file)
 
 	do {
 		c1 = std::fgetc(file);
-		c2 = (c1 != EOF ? std::fgetc(file) : EOF);
+		c2 = (!std::feof(file) ? std::fgetc(file) : EOF);
 
 		if ((c1 == 0xFF) && (c2 == 0xE1)) // EXIF header (0xFFE1)
 			break;
-	} while ((c1 != EOF) && (c2 != EOF));
+	} while (!std::feof(file));
 }
