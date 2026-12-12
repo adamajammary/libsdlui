@@ -27,14 +27,16 @@ iOS | MediaPlayer/MediaPlayer.h | [Media Player Framework](https://developer.app
 iOS | Photos/Photos.h | [Photos Framework](https://developer.apple.com/documentation/photos?language=objc)
 iOS | PhotosUI/PhotosUI.h | [PhotosUI Framework](https://developer.apple.com/documentation/photosui?language=objc)
 iOS | StoreKit/StoreKit.h | [StoreKit Framework](https://developer.apple.com/documentation/storekit?language=objc)
+iOS | sys/stat.h | [mkdir](https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/mkdir.2.html)
 iOS | UIKit/UIKit.h | [UIKit Framework](https://developer.apple.com/documentation/uikit?language=objc)
 iOS | UniformTypeIdentifiers/UniformTypeIdentifiers.h | [Uniform Type Identifiers framework](https://developer.apple.com/documentation/uniformtypeidentifiers?language=objc)
 Linux | gtk/gtk.h | [libgtk-4-dev](https://docs.gtk.org/gtk4/)
+Linux | sys/stat.h | [mkdir](https://linux.die.net/man/2/mkdir)
 macOS | AppKit/AppKit.h | [AppKit Framework](https://developer.apple.com/documentation/appkit?language=objc)
 macOS | Foundation/Foundation.h | [Foundation Framework](https://developer.apple.com/documentation/foundation?language=objc)
+macOS | sys/stat.h | [mkdir](https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man2/mkdir.2.html)
 macOS | UniformTypeIdentifiers/UniformTypeIdentifiers.h | [Uniform Type Identifiers framework](https://developer.apple.com/documentation/uniformtypeidentifiers?language=objc)
 Windows | shobjidl_core.h | [Win32 API](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/)
-Windows | windows.h | [WinMain](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-winmain)
 
 ## Compilers and C++20
 
